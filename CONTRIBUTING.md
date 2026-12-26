@@ -36,6 +36,15 @@ of them cosmetic. Use the pinned toolchain in `contracts/requirements-compile.tx
 `contracts/verify_teal_matches_source.py` checks the result in CI and will tell you which
 kind of difference you have produced.
 
+## Reporting a defect
+
+For an ordinary defect, search the [issue tracker](https://github.com/brandonjsellam-Releone/trelyan-falcon-inscription/issues)
+for an existing report. Open an issue if you do not find one. Include the version
+or commit, the relevant operating environment, what you expected, what you
+observed and the smallest non-sensitive example that shows the difference.
+For suspected security issues, follow the private reporting instructions in
+[SECURITY.md](SECURITY.md).
+
 ## How to propose changes
 
 1. **Open an issue first** for anything that changes protocol behavior, an
